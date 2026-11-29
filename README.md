@@ -1,11 +1,26 @@
-<div align="center">
+# Sosyal Pusula
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Yapay zeka destekli yalnızlık ölçümü, kişiselleştirilmiş 7 günlük sosyal gelişim görevleri ve dijital denge rehberi web uygulaması.
 
-  <h1>Built with AI Studio</h2>
+## Özellikler
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Dinamik Yalnızlık Ölçümü**: Kullanıcıyı yormayan, soru köküyle gramer ve anlam uyumlu 3-5 dinamik soru ve şefkatli yapay zeka analiz motoru.
+- **7 Günlük Kişisel Program**: Her değerlendirme sonucuna göre özel olarak hazırlanan günlük mikro eylemler ve günün hissini cümleye dökme ("user reflection") not defteri.
+- **5 Adımlı Haftalık Değerlendirme**: Haftalık duygusal durum, fayda sağlayan adımlar, zorlanılan noktalar, gözlemlenen sosyal değişim ve gelecek hafta hedefiyle bütüncül takip.
+- **Dijital Denge & İstatistikler**: Günlük ekran süresi ile yalnızlık düzeyi arasındaki korelasyonu (Pearson r) inceleyen çift çubuk grafiği ve veri tablosu.
+- **Görsel Konsept Seçici**: 3 farklı logo konsepti (Sıcak Kalp & Pusula, Sosyal Ağ & Takımyıldızı, Huzur Yaprağı) arasında anında geçiş.
+- **Koyu / Aydınlık Tema**: Kullanıcı tercihine göre uyarlanabilir modern tema desteği.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Geliştirme
 
-</div>
+```bash
+npm install
+npm run dev
+```
+Dev sunucusu varsayılan olarak `http://0.0.0.0:3000` üzerinde çalışır.
+
+## Üretim Derlemesi
+
+```bash
+npm run build
+```
